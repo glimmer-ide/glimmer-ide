@@ -1,9 +1,85 @@
 # Glimmer IDE
 
-Code Kotlin Android apps on your phone with Glimmer IDE. Build a real APK right on your phone, with libraries auto-downloaded for you, a smart editor, and built-in Git, Lint, and Signing support.
+**Code Kotlin Android apps on your phone — no computer needed.**
+
+![Glimmer IDE](assets/0-cover.png)
+
+**Android 7.0+** · **Free** · **No ads** · **Latest: v10.81**
+
+Glimmer IDE is a full Android development environment that runs on your phone. Write Kotlin, build a real installable APK right on the device, and share your app — all without a PC.
 
 ## Download
 
-Download the latest APK from the [Releases](https://github.com/glimmer-ide/glimmer-ide/releases) page.
+- **GitHub Releases (latest APK):** https://github.com/glimmer-ide/glimmer-ide/releases
+- **Download page on our blog:** https://glimmerbrowser.blogspot.com/2026/12/glimmer-ide-kotlin-android-ide-download.html
 
-Requires Android 7.0 or later. Free, with no ads.
+## Features
+
+- **Real APK build on your phone** — compile and package a genuine Android app directly on the device.
+- **Realtime build status** — follow each build step as it happens, with clear progress and messages.
+- **Libraries auto-download** — add popular libraries such as Jetpack Compose, CameraX, and Room; Glimmer IDE downloads what your project needs.
+- **Smart editor** — code completion, automatic imports, rename refactoring, and code formatting.
+- **Tidy project file tree + search** — browse your project files neatly and find files and text quickly.
+- **Git, Lint, and Signing built in** — version control, code checks, and APK signing without leaving the app.
+- **Export ZIP** — package and share your whole project as a ZIP file.
+- **Web and Flutter projects** — work on web and Flutter projects as well as native Kotlin Android apps.
+- **Beginner tutorial A–Z** — an 11-step guided tutorial in v10.81 to help you build your first app.
+- **Clearer error messages** — plain-English explanations that help you understand and fix problems.
+
+![Real APK build on your phone](assets/1-real-build.png)
+
+![Libraries auto-download](assets/2-libraries.png)
+
+![Smart editor](assets/3-smart-editor.png)
+
+![Git, Lint, and Signing](assets/4-git-lint-signing.png)
+
+## Screenshots
+
+![Glimmer IDE cover](assets/0-cover.png)
+
+![Real build](assets/1-real-build.png)
+
+![Libraries](assets/2-libraries.png)
+
+![Smart editor](assets/3-smart-editor.png)
+
+![Git, Lint, and Signing](assets/4-git-lint-signing.png)
+
+## Install
+
+1. Download the latest APK from [GitHub Releases](https://github.com/glimmer-ide/glimmer-ide/releases) or the [blog download page](https://glimmerbrowser.blogspot.com/2026/12/glimmer-ide-kotlin-android-ide-download.html).
+2. Open the downloaded APK file.
+3. If Android asks, allow installs from your browser or files app.
+4. Tap **Install**, then open Glimmer IDE and start coding.
+
+## Requirements
+
+- Android 7.0 or later
+- Enough free storage for your projects and downloaded libraries
+- Internet connection for downloading libraries and updates
+
+## FAQ
+
+**Do I need a computer?**
+No. You can write code, build a real APK, and install your app entirely on your phone.
+
+**Is Glimmer IDE free?**
+Yes — Glimmer IDE is free, with no ads.
+
+**How do updates work?**
+New versions are published on GitHub Releases and announced on our blog and Facebook page. Download the newest APK and install it over your current version; your projects stay on your device.
+
+**Which Android version do I need?**
+Android 7.0 or later.
+
+## Links
+
+- **Blog:** https://glimmerbrowser.blogspot.com/
+- **Facebook:** https://www.facebook.com/glimmer.browser
+- **GitHub Releases:** https://github.com/glimmer-ide/glimmer-ide/releases
+- **Download page:** https://glimmerbrowser.blogspot.com/2026/12/glimmer-ide-kotlin-android-ide-download.html
+
+## Support and feedback
+
+Found a bug or have a feature request? Please open an issue: https://github.com/glimmer-ide/glimmer-ide/issues
