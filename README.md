@@ -4,7 +4,7 @@
 
 ![Glimmer IDE](assets/0-cover.png)
 
-**Android 7.0+** · **Free** · **No ads** · **Latest: v10.98**
+**Android 7.0+** · **Free** · **No ads** · **Latest: v10.99**
 
 Glimmer IDE is a full Android development environment that runs on your phone. Write Kotlin, build a real installable APK right on the device, and share your app — all without a PC.
 
