@@ -4,9 +4,9 @@
 
 ![Glimmer IDE](assets/0-cover.png)
 
-**Android 7.0+** · **Free** · **No ads** · **Latest: v12.16**
+**Android 7.0+** · **Free** · **No ads** · **Latest: v12.17**
 
-### [⬇ Download Glimmer IDE v12.16 — latest APK](https://github.com/glimmer-ide/glimmer-ide/releases/latest)
+### [⬇ Download Glimmer IDE v12.17 — latest APK](https://github.com/glimmer-ide/glimmer-ide/releases/latest)
 
 Or use the [download page on our blog](https://glimmerbrowser.blogspot.com/2026/12/glimmer-ide-kotlin-android-ide-download.html).
 
@@ -22,7 +22,7 @@ Glimmer IDE is a full Android development environment that runs on your phone. W
 
 ## Download
 
-- **GitHub Releases (latest APK, v12.16):**  https://github.com/glimmer-ide/glimmer-ide/releases/latest
+- **GitHub Releases (latest APK, v12.17):**  https://github.com/glimmer-ide/glimmer-ide/releases/latest
 - **All releases:** https://github.com/glimmer-ide/glimmer-ide/releases
 - **Download page on our blog:** https://glimmerbrowser.blogspot.com/2026/12/glimmer-ide-kotlin-android-ide-download.html
 
