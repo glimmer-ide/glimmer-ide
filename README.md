@@ -4,9 +4,9 @@
 
 ![Glimmer IDE](assets/0-cover.png)
 
-**Android 7.0+** · **Free** · **No ads** · **Latest: v12.25**
+**Android 7.0+** · **Free** · **No ads** · **Latest: v12.26**
 
-### [⬇ Download Glimmer IDE v12.25 — latest APK](https://github.com/glimmer-ide/glimmer-ide/releases/latest)
+### [⬇ Download Glimmer IDE v12.26 — latest APK](https://github.com/glimmer-ide/glimmer-ide/releases/latest)
 
 Or use the [download page on our blog](https://glimmerbrowser.blogspot.com/2026/12/glimmer-ide-kotlin-android-ide-download.html).
 
@@ -19,14 +19,15 @@ Glimmer IDE is a full Android development environment that runs on your phone. W
 - **GitHub cloud build** — build large projects in the cloud when on-device building is not enough.
 - **Smart Kotlin editor** — code completion, automatic imports, rename refactoring, and formatting.
 - **Git, Lint, and Signing built in** — version control, code checks, and APK signing without leaving the app.
+- **Drag-and-drop Layout Designer** — visually design Android layouts by dragging and dropping components, then edit the generated layout in code.
 
 ## Download
 
-- **GitHub Releases (latest APK, v12.25):** https://github.com/glimmer-ide/glimmer-ide/releases/latest
+- **GitHub Releases (latest APK, v12.26):** https://github.com/glimmer-ide/glimmer-ide/releases/latest
 - **All releases:** https://github.com/glimmer-ide/glimmer-ide/releases
 - **Download page on our blog:** https://glimmerbrowser.blogspot.com/2026/12/glimmer-ide-kotlin-android-ide-download.html
 
-## Features (v12.25)
+## Features (v12.26)
 
 ### Professional code editor
 
@@ -64,13 +65,13 @@ Glimmer IDE is a full Android development environment that runs on your phone. W
 - **Libraries auto-download** — add popular libraries such as Jetpack Compose, CameraX, and Room; Glimmer IDE downloads what your project needs.
 - **Realtime build status** — follow each build step as it happens, with clear progress and messages.
 - **Build history with APK size and build time** — review past builds together with each APK's size and how long the build took.
-- **Git, Lint, and Signing built in** — version control, code checks, and APK signing without leaving the app.
+- **Git, Lint, and Signing built in** — version control, code checks, and APK signing without leaving the app. - **Drag-and-drop Layout Designer** — visually design Android layouts by dragging and dropping components, then edit the generated layout in code.
 - **Export ZIP** — package and share your whole project as a ZIP file.
 - **Clearer error messages** — plain-English explanations that help you understand and fix problems.
 
 ## Get started
 
-1. Download and install the latest APK (v12.25) from GitHub Releases above.
+1. Download and install the latest APK (v12.26) from GitHub Releases above.
 2. Create a new project from a template, or open an existing project.
 3. Write your Kotlin, Java, or C++ code, preview your layouts, and build your APK on your phone — or use GitHub cloud build for large projects.
 
