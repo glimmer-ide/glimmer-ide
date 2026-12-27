@@ -65,7 +65,8 @@ Glimmer IDE is a full Android development environment that runs on your phone. W
 - **Libraries auto-download** — add popular libraries such as Jetpack Compose, CameraX, and Room; Glimmer IDE downloads what your project needs.
 - **Realtime build status** — follow each build step as it happens, with clear progress and messages.
 - **Build history with APK size and build time** — review past builds together with each APK's size and how long the build took.
-- **Git, Lint, and Signing built in** — version control, code checks, and APK signing without leaving the app. - **Drag-and-drop Layout Designer** — visually design Android layouts by dragging and dropping components, then edit the generated layout in code.
+- **Git, Lint, and Signing built in** — version control, code checks, and APK signing without leaving the app.
+- **Drag-and-drop Layout Designer** — visually design Android layouts by dragging and dropping components, then edit the generated layout in code.
 - **Export ZIP** — package and share your whole project as a ZIP file.
 - **Clearer error messages** — plain-English explanations that help you understand and fix problems.
 
