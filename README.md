@@ -72,7 +72,7 @@ Glimmer IDE is a full Android development environment that runs on your phone. W
 
 ## Get started
 
-1. Download and install the latest APK (v12.35) from GitHub Releases above.
+1. Download and install the latest APK (v12.36) from GitHub Releases above.
 2. Create a new project from a template, or open an existing project.
 3. Write your Kotlin, Java, or C++ code, preview your layouts, and build your APK on your phone — or use GitHub cloud build for large projects.
 
