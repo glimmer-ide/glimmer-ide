@@ -2,7 +2,6 @@
 
 **Build APKs without a computer.** Code Kotlin Android apps entirely on your phone — no PC and no Android Studio needed.
 
-![Glimmer IDE](assets/0-cover.png)
 
 **Android 7.0+** · **Free** · **No ads** · **Latest: v12.39**
 
@@ -81,3 +80,13 @@ Glimmer IDE is a full Android development environment that runs on your phone. W
 Glimmer IDE's code editor is based on **sora-editor**, which is licensed under the **LGPL** (GNU Lesser General Public License). Credit and thanks go to the sora-editor project and its contributors.
 
 This repository contains the Glimmer IDE download information and assets only; the IDE source code is not published here.
+
+## Screenshots
+
+<p>
+  <img src="assets/01-home.jpg" alt="Glimmer IDE home screen" width="180">
+  <img src="assets/02-new-project.jpg" alt="Creating a new project in Glimmer IDE" width="180">
+  <img src="assets/03-build-config.jpg" alt="Build configuration in Glimmer IDE" width="180">
+  <img src="assets/04-editor-files.jpg" alt="Editor and project files in Glimmer IDE" width="180">
+  <img src="assets/05-build-apk.jpg" alt="Building an APK in Glimmer IDE" width="180">
+</p>
