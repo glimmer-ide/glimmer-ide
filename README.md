@@ -10,6 +10,12 @@
 Or use the [download page on our blog](https://glimmerbrowser.blogspot.com/2026/12/glimmer-ide-kotlin-android-ide-download.html).
 
 Glimmer IDE is a full Android development environment that runs on your phone. Write Kotlin, build a real installable APK right on the device, and share your app — all without a PC. Use popular libraries such as Jetpack Compose, Room, and CameraX, and switch to GitHub cloud build for large projects.
+## Tutorial: build a screen recorder app on your phone
+
+Make a complete screen recorder app in Kotlin (MediaProjection + microphone audio) on your phone with Glimmer IDE - one file, no computer.
+
+- Full guide: https://glimmerbrowser.blogspot.com/2026/12/make-screen-recorder-app-kotlin-android-.html
+- Discussion: https://github.com/glimmer-ide/glimmer-ide/discussions/2
 
 ## Highlights
 
