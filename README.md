@@ -3,9 +3,9 @@
 **Build APKs without a computer.** Code Kotlin Android apps entirely on your phone — no PC and no Android Studio needed.
 
 
-**Android 7.0+** · **Free** · **No ads** · **Latest: v12.49**
+**Android 7.0+** · **Free** · **No ads** · **Latest: v12.50**
 
-### [⬇ Download Glimmer IDE v12.49 — latest APK](https://github.com/glimmer-ide/glimmer-ide/releases/latest)
+### [⬇ Download Glimmer IDE v12.50 — latest APK](https://github.com/glimmer-ide/glimmer-ide/releases/latest)
 
 Or use the [download page on our blog](https://glimmerbrowser.blogspot.com/2026/12/glimmer-ide-kotlin-android-ide-download.html).
 
@@ -17,9 +17,9 @@ Make a complete screen recorder app in Kotlin (MediaProjection + microphone audi
 - Full guide: https://glimmerbrowser.blogspot.com/2026/12/make-screen-recorder-app-kotlin-android-.html
 - Discussion: https://github.com/glimmer-ide/glimmer-ide/discussions/2
 
-## What's new in v12.49
+## What's new in v12.50
 
-- **Room SQLite native loading fix** — fix Room SQLite native loading.
+- **Desktop Java methods in Room KSP fix** — fix desktop Java methods in Room KSP.
 
 
 
@@ -36,11 +36,11 @@ Make a complete screen recorder app in Kotlin (MediaProjection + microphone audi
 
 ## Download
 
-- **GitHub Releases (latest APK, v12.49):** https://github.com/glimmer-ide/glimmer-ide/releases/latest
+- **GitHub Releases (latest APK, v12.50):** https://github.com/glimmer-ide/glimmer-ide/releases/latest
 - **All releases:** https://github.com/glimmer-ide/glimmer-ide/releases
 - **Download page on our blog:** https://glimmerbrowser.blogspot.com/2026/12/glimmer-ide-kotlin-android-ide-download.html
 
-## Features (v12.49)
+## Features (v12.50)
 
 ### Professional code editor
 
@@ -85,7 +85,7 @@ Make a complete screen recorder app in Kotlin (MediaProjection + microphone audi
 
 ## Get started
 
-1. Download and install the latest APK (v12.49) from GitHub Releases above.
+1. Download and install the latest APK (v12.50) from GitHub Releases above.
 2. Create a new project from a template, or open an existing project.
 3. Write your Kotlin, Java, or C++ code, preview your layouts, and build your APK on your phone — or use GitHub cloud build for large projects.
 
