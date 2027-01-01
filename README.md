@@ -3,9 +3,9 @@
 **Build APKs without a computer.** Code Kotlin Android apps entirely on your phone — no PC and no Android Studio needed.
 
 
-**Android 7.0+** · **Free** · **No ads** · **Latest: v12.41**
+**Android 7.0+** · **Free** · **No ads** · **Latest: v12.42**
 
-### [⬇ Download Glimmer IDE v12.41 — latest APK](https://github.com/glimmer-ide/glimmer-ide/releases/latest)
+### [⬇ Download Glimmer IDE v12.42 — latest APK](https://github.com/glimmer-ide/glimmer-ide/releases/latest)
 
 Or use the [download page on our blog](https://glimmerbrowser.blogspot.com/2026/12/glimmer-ide-kotlin-android-ide-download.html).
 
@@ -22,18 +22,18 @@ Make a complete screen recorder app in Kotlin (MediaProjection + microphone audi
 - **Build real APKs on your phone** — compile, package, sign, and install genuine Android apps on the device.
 - **Compose, Room, and CameraX** — libraries auto-download when your project needs them.
 - **GitHub cloud build** — build large projects in the cloud when on-device building is not enough.
--  **Windows Connect** — code from your Windows browser on the same Wi-Fi, with the full file tree in the browser, instant connected status, and cancel auto-refresh. Files and builds stay on your phone, with build progress shown on both
+-  **Windows Connect** — code from your Windows browser on the same Wi-Fi — it stays connected when the phone IDE is closed until you tap Stop sharing, with notification controls, auto-reconnect, the full file tree in the browser, instant connected status, and cancel auto-refresh. Files and builds stay on your phone, with build progress shown on both
    - **Smart Kotlin editor** — code completion, automatic imports, rename refactoring, and formatting.
 - **Git, Lint, and Signing built in** — version control, code checks, and APK signing without leaving the app.
 - **Drag-and-drop Layout Designer** — visually design Android layouts by dragging and dropping components, then edit the generated layout in code.
 
 ## Download
 
-- **GitHub Releases (latest APK, v12.41):** https://github.com/glimmer-ide/glimmer-ide/releases/latest
+- **GitHub Releases (latest APK, v12.42):** https://github.com/glimmer-ide/glimmer-ide/releases/latest
 - **All releases:** https://github.com/glimmer-ide/glimmer-ide/releases
 - **Download page on our blog:** https://glimmerbrowser.blogspot.com/2026/12/glimmer-ide-kotlin-android-ide-download.html
 
-## Features (v12.41)
+## Features (v12.42)
 
 ### Professional code editor
 
@@ -78,7 +78,7 @@ Make a complete screen recorder app in Kotlin (MediaProjection + microphone audi
 
 ## Get started
 
-1. Download and install the latest APK (v12.41) from GitHub Releases above.
+1. Download and install the latest APK (v12.42) from GitHub Releases above.
 2. Create a new project from a template, or open an existing project.
 3. Write your Kotlin, Java, or C++ code, preview your layouts, and build your APK on your phone — or use GitHub cloud build for large projects.
 
