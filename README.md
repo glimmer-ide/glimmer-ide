@@ -3,9 +3,9 @@
 **Build APKs without a computer.** Code Kotlin Android apps entirely on your phone — no PC and no Android Studio needed.
 
 
-**Android 7.0+** · **Free** · **No ads** · **Latest: v12.66**
+**Android 7.0+** · **Free** · **No ads** · **Latest: v12.67**
 
-### [⬇ Download Glimmer IDE v12.66 — latest APK](https://github.com/glimmer-ide/glimmer-ide/releases/latest)
+### [⬇ Download Glimmer IDE v12.67 — latest APK](https://github.com/glimmer-ide/glimmer-ide/releases/latest)
 
 Or use the [download page on our blog](https://glimmerbrowser.blogspot.com/2026/12/glimmer-ide-kotlin-android-ide-download.html).
 
@@ -17,11 +17,11 @@ Make a complete screen recorder app in Kotlin (MediaProjection + microphone audi
 - Full guide: https://glimmerbrowser.blogspot.com/2026/12/make-screen-recorder-app-kotlin-android-.html
 - Discussion: https://github.com/glimmer-ide/glimmer-ide/discussions/2
 
-## What's new in v12.66
+## What's new in v12.67
 
-- **Compiler audit: the build log no longer floods.**
-- **Code errors now explain the cause and the exact fix.**
-- **The Room warning is shortened.**
+- **Incremental build graph with UP-TO-DATE stages** — unchanged stages are skipped for faster builds.
+- **Debugger** — breakpoints, conditions, watch expressions, variables, call stack, and step controls.
+
 
 
  
@@ -42,11 +42,11 @@ Make a complete screen recorder app in Kotlin (MediaProjection + microphone audi
 
 ## Download
 
-- **GitHub Releases (latest APK, v12.66):** https://github.com/glimmer-ide/glimmer-ide/releases/latest — `GlimmerIDE-v12.66.apk`
+- **GitHub Releases (latest APK, v12.67):** https://github.com/glimmer-ide/glimmer-ide/releases/latest — `GlimmerIDE-v12.67.apk`
 - **All releases:** https://github.com/glimmer-ide/glimmer-ide/releases
 - **Download page on our blog:** https://glimmerbrowser.blogspot.com/2026/12/glimmer-ide-kotlin-android-ide-download.html
 
-## Features (v12.66)
+## Features (v12.67)
 
 ### Professional code editor
 
@@ -91,7 +91,7 @@ Make a complete screen recorder app in Kotlin (MediaProjection + microphone audi
 
 ## Get started
 
-1. Download and install the latest APK (v12.66) from GitHub Releases above.
+1. Download and install the latest APK (v12.67) from GitHub Releases above.
 2. Create a new project from a template, or open an existing project.
 3. Write your Kotlin, Java, or C++ code, preview your layouts, and build your APK on your phone — or use GitHub cloud build for large projects.
 
