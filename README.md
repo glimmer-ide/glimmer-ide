@@ -3,9 +3,9 @@
 **Build APKs without a computer.** Code Kotlin Android apps entirely on your phone — no PC and no Android Studio needed.
 
 
-**Android 7.0+** · **Free** · **No ads** · **Latest: v12.61**
+**Android 7.0+** · **Free** · **No ads** · **Latest: v12.62**
 
-### [⬇ Download Glimmer IDE v12.61 — latest APK](https://github.com/glimmer-ide/glimmer-ide/releases/latest)
+### [⬇ Download Glimmer IDE v12.62 — latest APK](https://github.com/glimmer-ide/glimmer-ide/releases/latest)
 
 Or use the [download page on our blog](https://glimmerbrowser.blogspot.com/2026/12/glimmer-ide-kotlin-android-ide-download.html).
 
@@ -17,11 +17,11 @@ Make a complete screen recorder app in Kotlin (MediaProjection + microphone audi
 - Full guide: https://glimmerbrowser.blogspot.com/2026/12/make-screen-recorder-app-kotlin-android-.html
 - Discussion: https://github.com/glimmer-ide/glimmer-ide/discussions/2
 
-## What's new in v12.61
+## What's new in v12.62
 
-- **Room/Hilt KSP processor loading fixed:** ServiceLoaderLite descriptor patch corrected, dex10 toolchain with descriptor regression gate.
-- **GitHub auto-heal:** raises Room to 2.8.4 for Room 2.6.1 KSP2 signature bug.
-- **GitHub KSP version mismatch auto-heals:** version mismatches are corrected automatically.
+- **Room sqlite native load route fixed** (read-only toolchain copy, dex11).
+- **sqlite diagnostic** in build log.
+- **GitHub heal raises Room Gradle plugin to 2.8.4.**
 
  
 
@@ -41,11 +41,11 @@ Make a complete screen recorder app in Kotlin (MediaProjection + microphone audi
 
 ## Download
 
-- **GitHub Releases (latest APK, v12.61):** https://github.com/glimmer-ide/glimmer-ide/releases/latest — `GlimmerIDE-v12.61.apk`
+- **GitHub Releases (latest APK, v12.62):** https://github.com/glimmer-ide/glimmer-ide/releases/latest — `GlimmerIDE-v12.62.apk`
 - **All releases:** https://github.com/glimmer-ide/glimmer-ide/releases
 - **Download page on our blog:** https://glimmerbrowser.blogspot.com/2026/12/glimmer-ide-kotlin-android-ide-download.html
 
-## Features (v12.61)
+## Features (v12.62)
 
 ### Professional code editor
 
@@ -90,7 +90,7 @@ Make a complete screen recorder app in Kotlin (MediaProjection + microphone audi
 
 ## Get started
 
-1. Download and install the latest APK (v12.61) from GitHub Releases above.
+1. Download and install the latest APK (v12.62) from GitHub Releases above.
 2. Create a new project from a template, or open an existing project.
 3. Write your Kotlin, Java, or C++ code, preview your layouts, and build your APK on your phone — or use GitHub cloud build for large projects.
 
